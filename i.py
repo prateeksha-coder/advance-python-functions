@@ -1,2 +1,6 @@
-x= lambda a,b: a*20+b
-print(x(5,3))
+def func(n):
+    return n+10
+
+a=[18,45,68,32]
+result=map(func,a)
+print(tuple(result))
